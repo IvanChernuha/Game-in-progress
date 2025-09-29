@@ -1,0 +1,59 @@
+# =============== #
+# Unity игнор-файл #
+# =============== #
+
+# Ignore Free RPG Icons asset
+Assets/Free RPG Icons/
+Assets/Folder Customizer/
+Assets/HenrizyTools/
+
+# Системные папки Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Автоматически создаваемые файлы
+sysinfo.txt
+*.stacktrace
+*.pidb
+*.pdb
+*.mdb
+*.svd
+*.opendb
+
+# Настройки IDE
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.user
+*.userprefs
+
+# Архивы и временные
+*.unitypackage
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Rider
+*.sln.iml
+
+# Unity Asset Store Tools
+Assets/AssetStoreTools*
+
+# Кэш пакетов Unity
+Packages/manifest.json.meta
+Packages/packages-lock.json.meta
+
+# Не отслеживать Steam ID, если он личный (можно закоммитить вручную)
+steam_appid.txt

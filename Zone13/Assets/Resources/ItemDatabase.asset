@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6123dc05f0a4d814aa2964219ff78632, type: 3}
+  m_Name: ItemDatabase
+  m_EditorClassIdentifier: 
+  items:
+  - id: 1
+    displayName: Shell
+    icon: {fileID: 21300000, guid: 33cddcd61e69144449b696d94a079e64, type: 3}
+    maxStack: 10
+  - id: 2
+    displayName: Blood
+    icon: {fileID: 21300000, guid: 8925c87a7beb94c4bb8da70f92affebc, type: 3}
+    maxStack: 5
+  - id: 3
+    displayName: Poison
+    icon: {fileID: 21300000, guid: ea9306e1aa95eb8439400efefff9f8db, type: 3}
+    maxStack: 3
