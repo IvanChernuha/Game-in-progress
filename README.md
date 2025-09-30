@@ -1,2 +1,2 @@
-Unity game using Facepunch connection through steam firendlist 
-more indept updates with minigames and features tocome 
+Unity game using Facepunch connection through steam friend list
+more indept updates including mini games and features to come 
